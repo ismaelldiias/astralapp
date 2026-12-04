@@ -30,7 +30,7 @@ CORS(app)
 
 app.config["MAX_CONTENT_LENGTH"] = 50 * 1024 * 1024 #Requisição inteira pode ter no máximo 50 MB
 app.config["JWT_SECRET_KEY"] = os.getenv("JWT_SECRET_KEY")
-app.config["JWT_ACCESS_TOKEN_EXPIRES"] = timedelta(minutes=30)
+app.config["JWT_ACCESS_TOKEN_EXPIRES"] = timedelta(days=1)
 app.config["JWT_REFRESH_TOKEN_EXPIRES"] = timedelta(days=7)
 jwt = JWTManager(app)
     

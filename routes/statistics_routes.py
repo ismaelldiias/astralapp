@@ -15,7 +15,7 @@ statistics_bp = Blueprint("statistics", __name__)
 # Aba "Usuários": contagens + signo predominante por posicionamento
 @statistics_bp.route("/admin/statistics/users", methods=["GET"])
 @jwt_required()
-@roles_required("admin")
+@roles_required("astrologer","admin")
 def users_statistics():
     return users_statistics_controller()
 
@@ -23,7 +23,7 @@ def users_statistics():
 # Aba "Posts": contagens + top 10 mais vistos
 @statistics_bp.route("/admin/statistics/posts", methods=["GET"])
 @jwt_required()
-@roles_required("admin")
+@roles_required("astrologer","admin")
 def posts_statistics():
     return posts_statistics_controller()
 
@@ -31,6 +31,6 @@ def posts_statistics():
 # Aba "Busca": recebe lista de códigos, devolve ocorrências de cada um
 @statistics_bp.route("/admin/statistics/search", methods=["POST"])
 @jwt_required()
-@roles_required("admin")
+@roles_required("astrologer","admin")
 def search_statistics():
     return search_statistics_controller()

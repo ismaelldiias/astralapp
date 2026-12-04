@@ -187,7 +187,7 @@ def extract_planets(subject, aspects, local, unknownTime, typePlace):
             # Additional points
             "true_node": format_planet(subject.true_north_lunar_node),
             "chiron": format_planet(subject.chiron),
-            "mean_lilith": format_planet(subject.mean_lilith),
+            #"mean_lilith": format_planet(subject.mean_lilith),
         },
         "houses": {
             # Houses
@@ -334,7 +334,7 @@ def categorize_astrological_data(
         "pluto": "Pluto",
         "true_node": "True_North_Lunar_Node",
         "chiron": "Chiron",
-        "mean_lilith": "Mean_Lilith",
+        #"mean_lilith": "Mean_Lilith",
     }
 
     # 1. Categorias de ponto astrológico + signo [+ casa].

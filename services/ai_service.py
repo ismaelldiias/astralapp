@@ -74,7 +74,7 @@ def get_transcript(video_id: str):
 
         transcript = ytt_api.fetch(
             video_id,
-            languages=["pt-BR", "pt", "en"]
+            languages=["pt-BR", "pt"]
         )
 
     except InvalidVideoId:
